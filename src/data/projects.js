@@ -6,7 +6,7 @@ import tic from "../assets/tic.png";
 import weath from "../assets/weather.png";
 import shop from "../assets/shop.webp";
 import food from "../assets/food.png";
-import expence from "../assets/expence.webp";
+// import expence from "../assets/expence.webp";
 import resume from "../assets/resume-ana.jpg";
 import nexai from '../assets/NexAI.png';
 import desiner from '../assets/Designer.jpg';
