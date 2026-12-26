@@ -5,7 +5,6 @@ const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-container">
-        
         {/* Left Section */}
         <div className="footer-about">
           <h3>Shubham's Portfolio</h3>
@@ -16,11 +15,21 @@ const Footer = () => {
         <div className="footer-links">
           <h4>Quick Links</h4>
           <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#resume">Resume</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li>
+              <a href="#home">Home</a>
+            </li>
+            <li>
+              <a href="#about">About</a>
+            </li>
+            <li>
+              <a href="#resume">Resume</a>
+            </li>
+            <li>
+              <a href="#projects">Projects</a>
+            </li>
+            <li>
+              <a href="#contact">Contact</a>
+            </li>
           </ul>
         </div>
 
@@ -28,16 +37,32 @@ const Footer = () => {
         <div className="footer-socials">
           <h4>Connect</h4>
           <div className="social-icons">
-            <a href="https://github.com/ShubhamKumar-25/My-Profile" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/ShubhamKumar-25"
+              target="_blank"
+              rel="noreferrer"
+            >
               <i className="fab fa-github"></i>
             </a>
-            <a href="https://www.linkedin.com/in/shubham-kumar-3916162ba/" target="_blank" rel="noreferrer">
+            <a
+              href="https://www.linkedin.com/in/shubham-kumar-3916162ba/"
+              target="_blank"
+              rel="noreferrer"
+            >
               <i className="fab fa-linkedin"></i>
             </a>
-            <a href="https://x.com/Shubham7250kr?t=zXyKC2dhOvP2bCPgd_6ukQ&s=08" target="_blank" rel="noreferrer">
+            <a
+              href="https://x.com/Shubham7250kr?t=zXyKC2dhOvP2bCPgd_6ukQ&s=08"
+              target="_blank"
+              rel="noreferrer"
+            >
               <i className="fab fa-twitter"></i>
             </a>
-            <a href="https://www.instagram.com/the_rohangupta9167/" target="_blank" rel="noreferrer">
+            <a
+              href="https://www.instagram.com/the_rohangupta9167/"
+              target="_blank"
+              rel="noreferrer"
+            >
               <i className="fab fa-instagram"></i>
             </a>
           </div>
